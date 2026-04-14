@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64726a99a59b3faf24" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Demo.MauiapiConsumer.MainActivity, Demo.MauiapiConsumer">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64726a99a59b3faf24" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Demo.MauiapiConsumer.MainApplication, Demo.MauiapiConsumer" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Demo.MauiapiConsumer" module-name="Demo.MauiapiConsumer.dll">
+    <type assembly-qualified-name="Demo.MauiapiConsumer.MainActivity, Demo.MauiapiConsumer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="demo.mauiapiconsumer.MainActivity" java-key="crc64726a99a59b3faf24.MainActivity" managed-key="Demo.MauiapiConsumer.MainActivity" partial-assembly-qualified-name="Demo.MauiapiConsumer.MainActivity, Demo.MauiapiConsumer" />
+    <type assembly-qualified-name="Demo.MauiapiConsumer.MainApplication, Demo.MauiapiConsumer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="demo.mauiapiconsumer.MainApplication" java-key="crc64726a99a59b3faf24.MainApplication" managed-key="Demo.MauiapiConsumer.MainApplication" partial-assembly-qualified-name="Demo.MauiapiConsumer.MainApplication, Demo.MauiapiConsumer" />
+  </acw-types>
+</api>

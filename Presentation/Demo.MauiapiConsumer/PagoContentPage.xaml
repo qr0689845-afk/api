@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Demo.MauiapiConsumer.PagoContentPage"
+             Title="Registro de Pago"
+             BackgroundColor="#F5F5F5">
+
+    <ScrollView Padding="20">
+        <VerticalStackLayout Spacing="15">
+
+            <!-- VISITANTE -->
+            <Frame BorderColor="#0F62AC" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="1. DATOS DEL VISITANTE" FontAttributes="Bold" TextColor="#0F62AC" HorizontalOptions="Center" />
+                    <Entry x:Name="txtCedulaVisitante" Placeholder="Cédula Visitante" Keyboard="Numeric" />
+                    <Button Text="Buscar Visitante" Clicked="OnBuscarVisitanteClicked" BackgroundColor="#0F62AC" />
+                    <Label x:Name="lblNombreVisitante" Text="Nombre: ---" HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- CAJERO -->
+            <Frame BorderColor="#0F62AC" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="2. DATOS DEL CAJERO" FontAttributes="Bold" TextColor="#0F62AC" HorizontalOptions="Center" />
+                    <Entry x:Name="txtCedulaCajero" Placeholder="Cédula Cajero" Keyboard="Numeric" />
+                    <Button Text="Buscar Cajero" Clicked="OnBuscarCajeroClicked" BackgroundColor="#0F62AC" />
+                    <Label x:Name="lblNombreCajero" Text="Nombre: ---" HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- CHECK PAGO -->
+            <HorizontalStackLayout Spacing="15" HorizontalOptions="Center">
+                <Label Text="¿PAGO RECIBIDO?" VerticalOptions="Center" FontAttributes="Bold" />
+                <CheckBox x:Name="chkPagoRealizado" Color="#004179" />
+            </HorizontalStackLayout>
+
+            <!-- BOTONES ACCIÓN -->
+            <Button x:Name="btnRegistrarPago"
+                    Text="Registrar Pago" 
+                    Clicked="OnProcesarPagoClicked" 
+                    HeightRequest="60"
+                    BackgroundColor="#0F62AC" 
+                    FontAttributes="Bold" />
+
+            <Button x:Name="btnRegistrarSalidaDirecta"
+                    Text="Registrar Salida Ahora"
+                    TextColor="White"
+                    IsVisible="False" 
+                    Clicked="OnRegistrarSalidaDirectaClicked"
+                    HeightRequest="60"
+                    BackgroundColor="#0F62AC" 
+                    FontAttributes="Bold" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

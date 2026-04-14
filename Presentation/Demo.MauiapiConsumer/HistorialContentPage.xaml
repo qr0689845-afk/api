@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Demo.MauiapiConsumer.HistorialContentPage"
+             Title="Historial">
+    <!-- Usamos Grid con una fila de tamaño fijo para el filtro y "*" para la lista -->
+    <Grid RowDefinitions="Auto, *" Padding="10" RowSpacing="10">
+
+        <!-- SECCIÓN DE FILTROS (Fila 0) -->
+        <Border Grid.Row="0" Stroke="#0F62AC" StrokeThickness="2" Padding="15" StrokeShape="RoundRectangle 10">
+            <VerticalStackLayout Spacing="10">
+                <Label Text="CONTROL DE HISTORIAL 📋" FontAttributes="Bold" HorizontalOptions="Center" TextColor="#0F62AC" FontSize="16" />
+
+                <Label Text="1. Seleccionar Fecha:" FontSize="12" />
+                <DatePicker x:Name="pickerFecha" Format="dd/MM/yyyy" />
+
+                <Label Text="2. Filtrar por Cédula (Opcional):" FontSize="12" />
+                <Entry x:Name="txtCedula" Placeholder="Escriba la cédula..." Keyboard="Numeric" />
+
+                <Grid ColumnDefinitions="*, *, *" ColumnSpacing="5" Margin="0,10,0,0">
+                    <Button Grid.Column="0" Text="Todo" Clicked="OnCargarTodosLogsClicked" BackgroundColor="#AEC6CF" FontSize="11" />
+                    <Button Grid.Column="1" Text="Fecha" Clicked="OnBuscarLogDiaClicked" BackgroundColor="#4682B4" TextColor="White" FontSize="11" />
+                    <Button Grid.Column="2" Text="Cedula" Clicked="OnBuscarLogCedula" BackgroundColor="#0F62AC" TextColor="White" FontSize="11" />
+                </Grid>
+            </VerticalStackLayout>
+        </Border>
+
+        <!-- LISTA DE RESULTADOS (Fila 1 - Esta fila sí permite Scroll) -->
+        <CollectionView Grid.Row="1" x:Name="listaPersonas">
+            <CollectionView.Header>
+                <Label Text="Resultados:" FontAttributes="Bold" Margin="0,0,0,5" TextColor="#004179"/>
+            </CollectionView.Header>
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Margin="0,5" Padding="12" Stroke="LightGray" StrokeShape="RoundRectangle 5">
+                        <VerticalStackLayout Spacing="5">
+                            <!-- Nota: DatosJSON se ve feo porque es texto crudo. 
+                                 Luego podrías parsearlo para que se vea mejor -->
+                            <Label Text="{Binding DatosJSON}" TextColor="Blue" FontSize="12" />
+
+                            <BoxView HeightRequest="1" Color="Silver" Margin="0,2" />
+
+                            <HorizontalStackLayout Spacing="15">
+                                <Label Text="{Binding FechaRegistro, StringFormat='🕒 {0:G}'}" FontSize="11" TextColor="DarkBlue" FontAttributes="Bold" />
+                                <!-- Nota: Estos campos deben existir en tu clase HistorialLog para que Binding funcione -->
+                                <Label Text="{Binding EsVisitante, StringFormat='Vis: {0}'}" FontSize="11" />
+                                <Label Text="{Binding TieneVehiculo, StringFormat='Veh: {0}'}" FontSize="11" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+            <CollectionView.EmptyView>
+                <Label Text="No se encontraron registros." HorizontalOptions="Center" VerticalOptions="Center" Margin="0,50" TextColor="Gray" />
+            </CollectionView.EmptyView>
+        </CollectionView>
+    </Grid>
+</ContentPage>

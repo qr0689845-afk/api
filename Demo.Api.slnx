@@ -1,0 +1,20 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/Api/">
+    <File Path="RegistroPersona.cs" />
+    <Project Path="Demo.Api/Demo.Api.csproj">
+      <Platform Solution="*|x64" Project="x64" />
+    </Project>
+    <Project Path="Demo.ApiClient/Demo.ApiClient.csproj" Id="dc7dde82-633d-4cca-aa06-9346be9e903a">
+      <Platform Solution="*|x64" Project="x64" />
+      <Build Solution="*|x64" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/Demo.MauiapiConsumer/Demo.MauiapiConsumer.csproj" Id="28e5d038-da47-43ff-bf8a-7df15bd36391" />
+  </Folder>
+</Solution>

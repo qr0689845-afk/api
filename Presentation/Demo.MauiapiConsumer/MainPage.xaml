@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Demo.MauiapiConsumer.MainPage"
+             Title=" ">
+    
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Image
+                Source="logo_unet_azul.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a submarine number ten" />   
+
+            <Label Text="Ingreso UNET" 
+                   FontSize="22" FontAttributes="Bold" 
+                   HorizontalOptions="Center" TextColor="#004179" />
+
+                <Button
+                    x:Name="Scanner"
+                    Text="Registro de Entrada" 
+                    SemanticProperties.Hint="Page change"
+                    Clicked="OpenScannerPage"
+                    BackgroundColor="#004179"
+                    HorizontalOptions="Fill" />
+
+                <Button
+    
+                    Text="Añadir Visitante" 
+                    SemanticProperties.Hint="Page change"
+                    Clicked="OpenAddPage"
+                    BackgroundColor="#004179"
+                    HorizontalOptions="Fill" />
+
+                <Button
+    
+                     Text="Registrar Pago" 
+                     SemanticProperties.Hint="Page change"
+                     Clicked="OpenPagoPage"
+                    BackgroundColor="#004179"
+                     HorizontalOptions="Fill" />
+
+                <Button
+    
+                    Text="Consultar Historial de Registros" 
+                    SemanticProperties.Hint="Counts the number of times you click"
+                    Clicked="OpenLogPage"
+                    BackgroundColor="#004179"
+                    HorizontalOptions="Fill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

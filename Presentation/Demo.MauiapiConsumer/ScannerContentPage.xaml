@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.MAUI.Controls"
+             x:Class="Demo.MauiapiConsumer.ScannerContentPage"
+             Title="Registro">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="60">
+            <Picker x:Name="Entrada_Scaner_Manual" Title="Selecciona método de entrada" SelectedIndexChanged="OnPickerSelectedIndexChanged">
+                <Picker.Items>
+                    <x:String>✍ Manual</x:String>
+                    <x:String>📷 Scaner</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- SECCIÓN ESCÁNER -->
+            <VerticalStackLayout x:Name="SeccionEscaner" IsVisible="False">
+                <zxing:CameraBarcodeReaderView x:Name="barcodeReader" HeightRequest="300" WidthRequest="300" IsDetecting="True" BarcodesDetected="OnBarcodesDetected" />
+                <Label x:Name="barcodeResult" Text="Contenido del scan" HorizontalOptions="Center" Margin="25" />
+                <Border Stroke="#0F62AC" Padding="15" >
+                    <VerticalStackLayout Spacing="10">
+                        <Label x:Name="LabelCedula" Text="Cédula" FontAttributes="Bold" TextColor="#004179"/>
+                        <Label x:Name="LabelNombre" Text="Nombre Completo" />
+                        <Label x:Name="LabelVisitante" Text="¿Es Universitario o Visitante?" />
+                        <Picker x:Name="Vehiculo_O_No_Escaner" Title="¿Trae vehículo?" IsVisible="False">
+                            <Picker.Items>
+                                <x:String>Si</x:String>
+                                <x:String>No</x:String>
+                            </Picker.Items>
+                        </Picker>
+                        <HorizontalStackLayout Spacing="10">
+                            <Label Text="¿En la institución?" VerticalOptions="Center" IsVisible="False" />
+                            <CheckBox x:Name="chkEstaEnUnetScaner" IsEnabled="False" IsVisible="False" />
+                        </HorizontalStackLayout>
+                        <Picker x:Name="pickerAccion1" Title="Acción">
+                            <Picker.Items>
+                                <x:String>Entrada</x:String>
+                                <x:String>Salida</x:String>
+                            </Picker.Items>
+                        </Picker>
+                        <Button Text="Confirmar Registro" Clicked="AddLogScaner" BackgroundColor="#0F62AC" TextColor="White" FontAttributes="Bold" />
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+            <!-- SECCIÓN MANUAL -->
+            <VerticalStackLayout x:Name="SeccionManual" IsVisible="False">
+                <Border Stroke="#0F62AC" Padding="15">
+                    <VerticalStackLayout Spacing="10">
+                        <Entry x:Name="txtCedula" Placeholder="Cédula" Keyboard="Numeric" />
+                        <Button Text="Buscar por Cedula" Clicked="Search_Manual" BackgroundColor="#0F62AC" TextColor="White" FontAttributes="Bold" />
+                        <Label x:Name="lblNombreManual" Text="Nombre Completo" />
+                        <Label x:Name="lblTipoManual" Text="¿Es Universitario o Visitante?" />
+                        <Picker x:Name="Vehiculo_O_No_Manual" Title="¿Trae vehículo?" IsVisible="False">
+                            <Picker.Items>
+                                <x:String>Si</x:String>
+                                <x:String>No</x:String>
+                            </Picker.Items>
+                        </Picker>
+                        <HorizontalStackLayout Spacing="10">
+                            <Label Text="¿En la institución?" VerticalOptions="Center" IsVisible="False" />
+                            <CheckBox x:Name="chkEstaEnUnetManual" IsEnabled="False" IsVisible="False"/>
+                        </HorizontalStackLayout>
+                        <Picker x:Name="pickerAccion2" Title="Acción">
+                            <Picker.Items>
+                                <x:String>Entrada</x:String>
+                                <x:String>Salida</x:String>
+                            </Picker.Items>
+                        </Picker>
+                        <Button Text="Confirmar Registro" Clicked="AddLogManual" BackgroundColor="#0F62AC" TextColor="White" FontAttributes="Bold" />
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

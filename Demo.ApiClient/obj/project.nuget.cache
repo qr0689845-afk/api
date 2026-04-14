@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "iSaDUI/UNXA=",
+  "success": true,
+  "projectFilePath": "D:\\codigos\\demo1\\Demo.Api\\Demo.ApiClient\\Demo.ApiClient.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\keco\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.5\\microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512",
+    "C:\\Users\\keco\\.nuget\\packages\\microsoft.extensions.options\\10.0.5\\microsoft.extensions.options.10.0.5.nupkg.sha512",
+    "C:\\Users\\keco\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.5\\microsoft.extensions.primitives.10.0.5.nupkg.sha512",
+    "C:\\Users\\keco\\.nuget\\packages\\system.net.http.json\\10.0.5\\system.net.http.json.10.0.5.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Net.Http.Json no se eliminará. Considere la posibilidad de quitar este paquete de las dependencias, ya que es probable que no sea necesario.",
+      "projectPath": "D:\\codigos\\demo1\\Demo.Api\\Demo.ApiClient\\Demo.ApiClient.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\codigos\\demo1\\Demo.Api\\Demo.ApiClient\\Demo.ApiClient.csproj",
+      "libraryId": "System.Net.Http.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

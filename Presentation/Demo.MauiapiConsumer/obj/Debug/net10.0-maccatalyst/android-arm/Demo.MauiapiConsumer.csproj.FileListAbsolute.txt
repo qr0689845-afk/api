@@ -1,0 +1,14 @@
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\mauisplash.stamp
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\resizetizer\r\dotnet_bot@3x.png
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\resizetizer\r\dotnet_bot@2x.png
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\resizetizer\r\dotnet_bot.png
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\mauiimage.stamp
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\mauiimage.outputs
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\resizetizer\f\MauiInfo.plist
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\mauifont.stamp
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\resizetizer\f\OpenSans-Regular.ttf
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\resizetizer\f\OpenSans-Semibold.ttf
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\actool\_PartialAppManifest.items
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\actool\_BundleResourceWithLogicalName.items
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\coremlc\_PartialAppManifest.items
+D:\codigos\demo1\Demo.Api\Presentation\Demo.MauiapiConsumer\obj\Debug\net10.0-maccatalyst\android-arm\coremlc\_BundleResourceWithLogicalName.items

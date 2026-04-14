@@ -1,0 +1,13 @@
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\bin\Debug\net10.0\Demo.ApiClient.deps.json
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\bin\Debug\net10.0\Demo.ApiClient.dll
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\bin\Debug\net10.0\Demo.ApiClient.pdb
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\obj\Debug\net10.0\Demo.ApiClient.csproj.AssemblyReference.cache
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\obj\Debug\net10.0\Demo.ApiClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\obj\Debug\net10.0\Demo.ApiClient.AssemblyInfoInputs.cache
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\obj\Debug\net10.0\Demo.ApiClient.AssemblyInfo.cs
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\obj\Debug\net10.0\Demo.ApiClient.csproj.CoreCompileInputs.cache
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\obj\Debug\net10.0\Demo.ApiClient.sourcelink.json
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\obj\Debug\net10.0\Demo.ApiClient.dll
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\obj\Debug\net10.0\refint\Demo.ApiClient.dll
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\obj\Debug\net10.0\Demo.ApiClient.pdb
+D:\codigos\demo1\Demo.Api\Demo.ApiClient\obj\Debug\net10.0\ref\Demo.ApiClient.dll

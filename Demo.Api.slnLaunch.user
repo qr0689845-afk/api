@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "Demo.Api\\Demo.Api.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "Presentation\\Demo.MauiapiConsumer\\Demo.MauiapiConsumer.csproj",
+        "Action": "Start",
+        "DebugTarget": "Xiaomi M2006C3LG (Android 10.0 - API 29)"
+      }
+    ]
+  }
+]
